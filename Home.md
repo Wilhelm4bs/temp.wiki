@@ -1,3 +1,3 @@
 Welcome to the temp wiki!
 
-Wiki
+`https://www.goodreads.com/search?utf8=%E2%9C%93&query=${Q}`
